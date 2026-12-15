@@ -60,6 +60,7 @@
 body {
 
     background-color: var(--bg-page);
+    width: 100%;
 
     .mainContainer  {
         padding: 1.8rem 2.5rem;

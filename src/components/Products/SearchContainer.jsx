@@ -13,7 +13,7 @@ const SearchContainer =({products})=> {
 
     if(products.length===0) return <p>No hay productos habilitados</p>
     if(filteredProducts.length===0)
-        return <p>No hay productos encontrados que coincidan con {search}</p>
+        return <p className={styles.productsFound}>No hay productos encontrados que coincidan con <span>{search}</span></p>
 
     return (
         <>
