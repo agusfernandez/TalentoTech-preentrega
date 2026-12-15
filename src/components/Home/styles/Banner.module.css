@@ -8,6 +8,16 @@
         background-position: center;
         height: 400px;
         display: block;
+
+        @media (max-width: 768px) {
+            padding: 15px;
+            
+        }
+              
+        @media (max-width: 480px) {
+            padding: 10px;
+            
+        }
         .homeBannerContent {
             display: flex;
             flex-direction: column;
@@ -17,6 +27,15 @@
             background-color: #ffffff;
             border-radius: 10px;
             width: 55%;
+
+                @media (max-width: 768px) {
+                width:auto;
+            
+             }
+
+    
+
+      
             .homeBannerTitle {
                 color: #000;
                 text-align: left;
@@ -25,6 +44,13 @@
                 margin-top: 0;
                 line-height: 2.1rem;
 
+            }
+
+            .homeBannerDescription {
+                color: #4B4640;
+                font-size: 1rem;
+                text-align: left;
+                margin-bottom: 40px;
             }
         }
 
@@ -36,12 +62,7 @@
 
 
 
-.homeBannerDescription {
-    color: #4B4640;
-    font-size: 1rem;
-    text-align: left;
-    margin-bottom: 40px;
-}
+
 
 .homeBannerButton {
     background-color: #000;
