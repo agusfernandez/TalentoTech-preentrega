@@ -13,15 +13,24 @@
         justify-content: center;
         flex-wrap: wrap;
         align-items: center;
+        align-content: center;
         span {
             font-size: .6rem;
             color: var(--text-accent);
+        }
+
+        h3{
+            font-size: clamp(1.3rem, 1vw, 1.4rem);
+            text-align: center;
         }
         p {
             width: 60%;
             text-align: center;
             font-size: .8rem;
             color: var(--text-secondary);
+            @media (max-width: 768px) {
+                width: 100%;
+            }
         }
         .inputSection {
             padding: 10px;
@@ -31,6 +40,8 @@
             justify-content: center;
             gap:5px;
             width: 100%;
+            flex-wrap: wrap;
+
             
 
             input {
@@ -56,12 +67,21 @@
         justify-content: space-between;
         gap: 10px;
         padding: 0;
+        @media (max-width: 480px) {
+                flex-direction: column;
+                gap: 20px;
+        }
         .linksContent {
             display: flex;
             flex-direction: row;
             justify-content: space-between;
+            flex-wrap: wrap;
             gap: 10px;
             padding: 0;
+            @media (max-width: 480px) {
+                flex-direction: column;
+                gap: 20px;
+            }
              .link {
                 text-decoration: none;
                 color: #000;
